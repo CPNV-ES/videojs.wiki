@@ -8,7 +8,7 @@ Ce document a pour but de vous expliquer l’architecture de cette application. 
 # Stockage des données
 Pour le stockage de donnée nous utilisons un SGBD en NoSQL appelé **MongoDB **. Les données sont stockées sous formes de collections, chaque champs d'un enregistrement peux être diffèrent d'un autre.
 
-Notre application créer trois collection distinct :
+Notre application crée trois collection distinct :
 
 1. Extensions : Collection contenant toutes les extensions de format video
 
@@ -23,6 +23,24 @@ Cette application utilise plusieurs api :
 
 # Architecture
 Description de l’arborescence de l’application : videojs
+
+-- client : Il s’agit de la partie front end de notre application elle contient toutes les vue ainsi que leurs évènements (action exécutée lors d’un clic sur un élément).  
+
+-- collections : Contient toutes les déclarations de collection. C’est dans ce packages que l’on génère nos trois collections : Extensions, movies, sources.
+
+-- lib : Contient uniquement le router (effectue le rooting des url de l’application).
+
+-- packages : 
+
+-- public : packages contenant toutes les images ainsi que les polices de l’application.
+
+-- server : Contient tous les fichiers utilisé par le serveur. 
+
+Explication du fonctionnement général de l'application : comment elle rechercher des filmes comment elle inscrit ces données etc...
+
+# Description des fichiers
+
+Ici une description plus détaillée
 
 -- client
 
@@ -55,8 +73,6 @@ Description de l’arborescence de l’application : videojs
 -- public
 
 -- server
-
-# Description des fichiers
 # Description des actions
 # Description des fonctionalités
 # Conclusion
