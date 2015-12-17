@@ -22,23 +22,38 @@ Cette application utilise plusieurs api :
 * themoviedb : cette api permet de faire les requetes directement à the movieDB. C'est elle qui nous donnes toutes les informations sur les films recherché.
 
 # Architecture
-Description de l’arborescence de l’application :
-Dossier : 
-videojs
+Description de l’arborescence de l’application : videojs
+
 -- client
----- css
----- details
----- detailsNoTmdb
----- header
----- home
----- movie
----- source
----- template
----- lib
+
+--- css
+
+--- bindTmdb
+
+--- details
+
+--- detailsNoTmdb
+
+--- header
+
+--- home
+
+--- lib
+
+--- movie
+
+--- sources
+
+--- template
+
 -- collections
+
 -- lib
+
 -- packages
+
 -- public
+
 -- server
 
 # Description des fichiers
