@@ -79,7 +79,19 @@ Ici une description plus détaillée
 # Description des fonctionnalités
 L'application regroupe plusieurs actions possibles.
 * Ajout/suppression de chemin système pour récupérer les fichiers vidéos.
-* Affichage des films via l'interface 
+* Affichage des films via l'interface.
+* Système de recherche.
+  * Par le nom
+  * Par le nom du fichier
+  * Par un membre du staff (réalisateur, etc)
+  * Par un acteur
+  * Par une année de début/fin
+  * Par les genres (action, animation, etc...)
+* Cacher/afficher les films non trouvé par l'API.  
+* Affichage des détails d'un film.  
+  * Informations détaillées, description, score des votes, jaquette, acteurs, photo divers du film.  
+* Modification/suppression du film (si l'API à trouvé le mauvais film).    
+* Informer l'utilisateur que le système est en recherche de films (API limitée) 
 
 # Conclusion
 
@@ -87,3 +99,4 @@ Au stade actuel l'application est fonctionnelle, elle pourrait avoir plusieurs a
 * Gestion des séries et épisodes (Grosse fonctionnalités)  
 * Trouvé une alternative pour la dépendance d'internet avec l'API  
 * Un système de pagination pour alléger le navigateur de l'utilisateur  
+* Utiliser une clé d'API illimitée
