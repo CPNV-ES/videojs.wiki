@@ -97,7 +97,7 @@ dossier client :
   ```
   * movies.js : Génère/charge la collection **"Movies"**. Elle contient la totalité des information sur les fichié scané aisni que des information concrenant les films.
 
-Voici un exemple d'un élément de la collection **"Movies"** ou un film a été trouvé :
+  Voici un exemple d'un élément de la collection **"Movies"** lorsque un film a été trouvé :
   ```json
   {
     "_id": "JSLXJav5zqmaGm47r",
