@@ -35,6 +35,23 @@ Deux packages locaux sont au centre de l'application
 
 ## filemonitor
 
+### Quésaco
+Ce package analyse les sources et déclenche des events lorsqu'un fichier et ajouter et / ou supprimer
+
+### Méthode publique
+```javascript
+// Both : relance la synchronisation et rechargeant les sources et les extensions
+filemonitor.both();
+// Sources : relance la synchronisation en rechargeant les sources seulement
+filemonitor.sources();
+// Extensions : relance la syncronisation en rechargeant les extensions seulement
+filemonitor.extensions();
+// On : ajoute un callback pour la création, modification ou suppression d'un fichier
+filemonitor.on('create',function(file){ ... });
+filemonitor.on('update',function(file){ ... });
+filemonitor.on('delete',function(file){ ... });
+```
+
 ## themoviedb
 
 ### Quésaco
