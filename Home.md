@@ -283,6 +283,13 @@ Cette attribut est la uniquement lorsque l'api n'as pas trouvé le film ou lorsq
   }
   ```
 
+  * lib : Contient le routeur de notre application, c’est lui qui redirige les url vers les bon Templates.
+
+| Ressource URI  | Description  |
+|---|---|
+|  / | Charge la home page (Template **home.html**)  |
+|  /film/:id |   | 
+|   |   |  
 
 -- lib
 
