@@ -83,7 +83,7 @@ dossier client :
     * loading.html : Affiche uniquement le logo de l'application pendant le chargement de celui-ci.
     
 * collections : Génère les collections pour notre base de donnée.
-  * extensions.js : Génère/charge la collection **"Extensions"**. Elle contient toutes les extensions par défaut. Ces extensions par défaut sont contenues dans le fichier de configuration settings.json situé à la racine du projet.
+  * extensions.js : Génère / charge la collection **"Extensions"**. Elle contient toutes les extensions par défaut. Ces extensions par défaut sont contenues dans le fichier de configuration settings.json situé à la racine du projet.
 
 
   Voici un exemple d'un élément de la collection **"Extensions"** :
@@ -95,7 +95,7 @@ dossier client :
   "updateAt": 1450444573179
 }
   ```
-  * movies.js : Génère/charge la collection **"Movies"**. Elle contient la totalité des information sur les fichié scané aisni que des information concrenant les films.
+  * movies.js : Génère / charge la collection **"Movies"**. Elle contient la totalité des information sur les fichié scané aisni que des information concrenant les films.
 
   Voici un exemple d'un élément de la collection **"Movies"** lorsque un film a été trouvé :
   ```json
@@ -273,7 +273,16 @@ dossier client :
   ```
 Cette attribut est la uniquement lorsque l'api n'as pas trouvé le film ou lorsque l'utilisateur a choisi de supprimer le film à l'aide de l'interface "\_nosearch".
 
-  * sources.js :
+  * sources.js : Génére / Charge la collection **"Sources"**. Elle contient la liste des chemins vers les dossiers à scanner. 
+  ```json
+  {
+      "_id": "t4PBQ2A8baNWRs4kJ",
+      "source": "C:\\Users\\user_name\\Desktop\\video",
+      "createAt": 1450444595035,
+      "updateAt": 1450444595035
+  }
+  ```
+
 
 -- lib
 
