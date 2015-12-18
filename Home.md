@@ -51,29 +51,39 @@ Explication du fonctionnement général de l'application : comment elle recherch
 
 Ici une description plus détaillée
 
--- client
+dossier client :
 
---- css
+> Chaques dossier de templates possède la même arborescence (details, detailsNoTmdb, header, home, movie, sources, template)  : 
+* un dossier de Template générique : 
+  * *.html : Il s'agit du Template en lui-même.
+  * events.js : Contient tous les évènements du Template (click sur un bouton etc ...).
+  * helpers.js : Ce fichier est utilisé pour retourner des valeurs à notre Template. Par exemple pour retourner un boolean.
+  * *.css : Fichier contenant le style css spécifique au Template.
 
---- bindTmdb
+* css : Contient tous les fichiers css généraux à l'application. Lorsque vous avez besoins d'ajouter une règle css pour un Template. Veuillez ajouter la nouvelle règle dans le dossier du Template.
 
---- details
+* details : Template détails, il est utilisé pour afficher tous les détails d'un film après la sélection de celui-ci depuis la home page. Il affiche en outre une description, la liste des acteurs, son coût etc...
 
---- detailsNoTmdb
+* detailsNoTmdb : Template permettant d'afficher dans la vue **détails** que aucun film n'as été trouvé. Ce Template est affiché uniquement si l'api the moviedb ne nous retourne aucun film.
 
---- header
+* header : Template permettant d'afficher le menu à gauche lorsque l'utilisateur est sur la ** home page **.
 
---- home
+* home : Template principal, il fait le lien avec les autre Template. Si l'application détecte aucune source on appel automatiquement le Template ** source **. 
 
---- lib
+* movie : Template pour la jaquette du film. Cette jaquette est uniquement utilisée dans la **home page** ( la home page boucle dessus suivant le nombre de film trouvé ). Ce Template gère le fait qu'il n'y est pas d'information sur le film ( l'api n'as pas trouvé le film ).
 
---- movie
+* lib : Dossier contenant tous les fichier javascript nécessaire au fonctionnement de la web application.
+    > Meteor charge en priorité les fichier nommé en main.\*. Ensuite Meteor charge les fichiers dans les sous-répertoires avant les fichiers dans les répertoires parents , afin que les fichiers inclus dans le sous-répertoire le plus profond sont chargés en premier, les fichiers dans le répertoire racine soient chargés en dernier.
 
---- sources
+* sources : Template de configuration, il permet d'ajouter, supprimer des sources. C'est ici aussi où l'on peut  afficher ou masquer les films non trouvés.
 
---- template
-
--- collections
+* template : Contient les templates générique, erreur 404, app, loading
+  * Pendant le chargement Meteor charge le Template **app.html** qui lui-même charge le Template **loading.html**.
+    * app.html : Est chargé uniquement pendant que Meteor s’initialise. Ce Template charge le template loading.
+    * loanding.html : Affiche uniquement le logo de l'application pendant le chargement de celui-ci.
+    
+* collections : Génére les collection au nivau de notre base de données.
+  * E
 
 -- lib
 
@@ -82,6 +92,7 @@ Ici une description plus détaillée
 -- public
 
 -- server
+
 # Description des actions
 
 
