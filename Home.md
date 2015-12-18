@@ -74,5 +74,14 @@ Ici une description plus détaillée
 
 -- server
 # Description des actions
+
+
 # Description des fonctionalités
+
+
 # Conclusion
+
+Au stade actuel l'application est fonctionnelle, elle pourrait avoir plusieurs améliorations dans de prochaines versions :
+* Gestion des séries et épisodes (Grosse fonctionnalités)  
+* Trouvé une alternative pour la dépendance d'internet avec l'API  
+* Un système de pagination pour alléger le navigateur de l'utilisateur  
