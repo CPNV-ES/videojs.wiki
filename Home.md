@@ -30,9 +30,9 @@ Description de l’arborescence de l’application : videojs
 
 -- lib : Contient uniquement le router (effectue le rooting des url de l’application).
 
--- packages : 
+-- packages : Deux packages qui gère les fichiers système et l'API. 
 
--- public : packages contenant toutes les images ainsi que les polices de l’application.
+-- public : Packages contenant toutes les images ainsi que les polices de l’application.
 
 -- server : Contient tous les fichiers utilisé par le serveur. 
 
