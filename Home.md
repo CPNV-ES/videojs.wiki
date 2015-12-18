@@ -82,8 +82,198 @@ dossier client :
     * app.html : Chargé uniquement pendant que Meteor s’initialise. Ce Template charge le template loading.
     * loading.html : Affiche uniquement le logo de l'application pendant le chargement de celui-ci.
     
-* collections : Génére les collections au niveau de notre base de données.
-  * E
+* collections : Génère les collections pour notre base de donnée.
+  * extensions.js : Génère/charge la collection **"Extensions"**. Elle contient toutes les extensions par défaut. Ces extensions par défaut sont contenues dans le fichier de configuration settings.json situé à la racine du projet.
+
+
+  Voici un exemple d'un élément de la collection **"Extensions"** :
+  ```json
+{
+  "_id": "a2eJWDMgLJ8ZJkpzS",
+  "extension": ".webm",
+  "createAt": 1450444573179,
+  "updateAt": 1450444573179
+}
+  ```
+  * movies.js : Génère/charge la collection **"Movies"**. Elle contient la totalité des information sur les fichié scané aisni que des information concrenant les films.
+
+Voici un exemple d'un élément de la collection **"Movies"** ou un film a été trouvé :
+  ```json
+  {
+    "_id": "JSLXJav5zqmaGm47r",
+    "path": "C:\\Users\\use_name\\Desktop\\video\\Avatar.mkv",
+    "filename": "Avatar.mkv",
+    "createAt": 1450444595047,
+    "updateAt": 1450444595047,
+    "themoviedb": {
+      "adult": false,
+      "backdrop_path": "/5XPPB44RQGfkBrbJxmtdndKz05n.jpg",
+      "belongs_to_collection": {
+        "id": 87096,
+        "name": "Avatar",
+        "poster_path": "/oexAr649CHHdS0akKEDiHQT1qIk.jpg",
+        "backdrop_path": "/9s4BM48NweGFrIRE6haIul0YJ9f.jpg"
+      },
+      "budget": 237000000,
+      "genres": [
+        {
+          "id": 28,
+          "name": "Action"
+        },
+        {
+          "id": 12,
+          "name": "Aventure"
+        }
+      ],
+      "homepage": "",
+      "id": 19995,
+      "imdb_id": "tt0499549",
+      "original_language": "en",
+      "original_title": "Avatar",
+      "overview": "Malgré sa paralysie, Jake Sully, un ancien marine immobilisé dans un fauteuil roulant, est resté un combattant au plus profond de son être. Il est recruté pour se rendre à des années-lumière de la Terre, sur Pandora, où de puissants groupes industriels exploitent un minerai rarissime destiné à résoudre la crise énergétique sur Terre. Parce que l'atmosphère de Pandora est toxique pour les humains, ceux-ci ont créé le Programme Avatar, qui permet à des \"pilotes\" humains de lier leur esprit à un avatar, un corps biologique commandé à distance, capable de survivre dans cette atmosphère létale. Ces avatars sont des hybrides créés génétiquement en croisant l'ADN humain avec celui des Na'vi, les autochtones de Pandora.",
+      "popularity": 4.658541,
+      "poster_path": "/iHyW1522lgxAY76jCqMD1dA60DK.jpg",
+      "production_companies": [
+        {
+          "name": "20th Century Fox",
+          "id": 25
+        }
+      ],
+      "production_countries": [
+        {
+          "iso_3166_1": "US",
+          "name": "United States of America"
+        }
+      ],
+      "release_date": "2009-12-18",
+      "revenue": 2781505847,
+      "runtime": 166,
+      "spoken_languages": [
+        {
+          "iso_639_1": "en",
+          "name": "English"
+        }
+      ],
+      "status": "Released",
+      "tagline": "Entrez dans le monde de Pandora.",
+      "title": "Avatar",
+      "video": false,
+      "vote_average": 7,
+      "vote_count": 7045,
+      "trailers": {
+        "quicktime": [],
+        "youtube": [
+          {
+            "name": "Bande annonce VF HD",
+            "size": "HD",
+            "source": "KyFoIvQgr8U",
+            "type": "Trailer"
+          }
+        ]
+      },
+      "images": {
+        "backdrops": [
+          {
+            "aspect_ratio": 1.77777777777778,
+            "file_path": "/5XPPB44RQGfkBrbJxmtdndKz05n.jpg",
+            "height": 1080,
+            "iso_639_1": null,
+            "vote_average": 5.88311688311688,
+            "vote_count": 47,
+            "width": 1920
+          },
+          {
+            "aspect_ratio": 1.77777777777778,
+            "file_path": "/xSxlmtLz2NYtO07N4WexY1y53pl.jpg",
+            "height": 1080,
+            "iso_639_1": null,
+            "vote_average": 5.83758503401361,
+            "vote_count": 49,
+            "width": 1920
+          }
+        ],
+        "posters": [
+          {
+            "aspect_ratio": 0.704095112285337,
+            "file_path": "/6YZ2Cc4kYN4OLa13Yu4C6lIVHW3.jpg",
+            "height": 2271,
+            "iso_639_1": null,
+            "vote_average": 0,
+            "vote_count": 0,
+            "width": 1599
+          }
+        ]
+      },
+      "keywords": {
+        "keywords": [
+          {
+            "id": 1463,
+            "name": "culture clash"
+          },
+          {
+            "id": 2964,
+            "name": "future"
+          }
+        ]
+      },
+      "credits": {
+        "cast": [
+          {
+            "cast_id": 242,
+            "character": "Jake Sully",
+            "credit_id": "5602a8a7c3a3685532001c9a",
+            "id": 65731,
+            "name": "Sam Worthington",
+            "order": 0,
+            "profile_path": "/9XzAE3ZnCnazub4xrSY8YBN7sNq.jpg"
+          },
+          {
+            "cast_id": 3,
+            "character": "Neytiri",
+            "credit_id": "52fe48009251416c750ac9cb",
+            "id": 8691,
+            "name": "Zoe Saldana",
+            "order": 1,
+            "profile_path": "/phTTdRgxoJmenhtmXxfmCfpvGbX.jpg"
+          }
+        ],
+        "crew": [
+          {
+            "credit_id": "539c47ecc3a36810e3001f87",
+            "department": "Art",
+            "id": 496,
+            "job": "Production Design",
+            "name": "Rick Carter",
+            "profile_path": null
+          },
+          {
+            "credit_id": "539c482cc3a36810c1002062",
+            "department": "Art",
+            "id": 1032536,
+            "job": "Production Design",
+            "name": "Robert Stromberg",
+            "profile_path": "/gqP1k0dJxRVj08xudosdROOn2UK.jpg"
+          }
+        ]
+      }
+    }
+  }
+  ```
+Voici un exemple d'un élément de la collection **"Movies"** ou un film n'a pas été trouvé :
+```json
+{
+  "_id": "STLWQi4HPEPRzvtzu",
+  "path": "C:\\Users\\user_name\\Desktop\\video\\to54564to.avi",
+  "filename": "to54564to.avi",
+  "createAt": 1450451580093,
+  "updateAt": 1450451580093,
+  "_nosearch": true
+}
+
+```
+Cette attribut est la uniquement lorsque l'api n'as pas trouvé le film ou lorsque l'utilisateur a choisi de supprimer le film au niveau à l'aide de l'interface "\_nosearch".
+
+  * sources.js :
 
 -- lib
 
