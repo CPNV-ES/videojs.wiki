@@ -128,7 +128,7 @@ Cette attribut est la uniquement lorsque l'api n'a pas trouvé le film ou lorsqu
 
   * lib : Contient le routeur de notre application, c’est lui qui redirige les url vers les bons Templates.
 
-  * packages 
+  * packages : contient les deux packages locaux filemonitor et themoviedb
 
   * public : Contient toutes les images ainsi que les polices de la web application.
 
@@ -371,3 +371,6 @@ Au stade actuel l'application est fonctionnelle, elle pourrait avoir plusieurs a
 * Trouvé une alternative pour la dépendance d'internet avec l'API.  
 * Un système de pagination pour alléger le navigateur de l'utilisateur. 
 * Utiliser une clé d'API illimitée.
+
+# P.S.
+En cas de problème, ´# meteor reset´ ça fait pas d'mal :+1:
