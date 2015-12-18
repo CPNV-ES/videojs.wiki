@@ -30,13 +30,28 @@ Notre application crée **trois collections distinctes** :
 
 3. Movies : Collection contenant toutes les informations concernant un film (contient aussi son chemin).
 
-# API
-Cette application utilise une api :
+# Packages locaux
+Deux packages locaux sont au centre de l'application
 
-## themoviedb 
-Cette api permet de faire les requêtes directement à themoviedb. C'est elle qui nous donne toutes les informations sur les films recherché. Pour pouvoir utiliser l'application il faut créer un compte sur [www.themoviedb.org](www.themoviedb.org) et faire une demande de clé d'API.
+## filemonitor
 
-[www.themoviedb.org/](https://www.themoviedb.org/)
+## themoviedb
+
+### Quésaco
+Nous avons décider d'utiliser l'API Themoviedb. C'est elle qui nous donne toutes les informations sur les films recherché.
+
+### Demander une clé API
+Pour pouvoir l'utiliser, il faut faire une demander de clé sur [www.themoviedb.org](http://www.themoviedb.org) et la coller dans le fichier `settings.json` à la racine du projet.
+
+### Méthode publique
+```javascript
+// Search : fait une recherche et retourne les résultats obtenus
+themoviedb.search('Avatar');
+// Find : cherche les informations précises pour un film
+themoviedb.find(19995);
+// Algo : parse le nom d'un fichier, retourne les infos précises du film si il le trouve
+themoviedb.algo('The.Staying.Alive.S05E02.720p.HDTV.x264-KILLERS[rartv].mkv');
+```
 
 # Architecture
 Description de l’arborescence de l’application : videojs
