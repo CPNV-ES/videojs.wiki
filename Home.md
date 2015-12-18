@@ -283,21 +283,21 @@ Cette attribut est la uniquement lorsque l'api n'as pas trouvé le film ou lorsq
   }
   ```
 
-  * lib : Contient le routeur de notre application, c’est lui qui redirige les url vers les bon Templates.
+  * lib : Contient le routeur de notre application, c’est lui qui redirige les url vers les bon Template.
 
 | Ressource URI  |                 Description                      |
 |     ---        |                    ---                           |
 |  /             | Charge la home page (Template **home.html**)     |
 |  /film/:id     | Charge la vue détail (Template **details.html**), :id -> _id (clef primaire du document dans la collection **"Movies"**) si la clef primaire est invalide on redirige sur le / |  
-                                           
 
--- lib
+  * packages 
 
--- packages
+  * public : Contient toutes les images ainsi que les polices de la web application.
 
--- public
-
--- server
+  * server : Dossier back-end.
+    * file : Scan l’arborescence des sources, ajoute des évènements afin de détecter les changements dans le système de fichier (ajout, suppression de fichier (film)).
+    * themoviedb : Ajoute un observer sur la collection **"Movies"**. Lorsque un nouvelle élément est ajouté on rechercher ces informations à l'aide de l'objet Themoviedb (packages/themoviedb.js).
+    * default_extension : Charge les extensions par défaut au démarrage du serveur si la collection **"Extensions"** est vide. Il utilise le fichier config.json pour récupérer la liste par défaut d'extension.
 
 # Description des actions
 
