@@ -7,22 +7,20 @@ Cette application utilise le framework javascript **Meteor 1.2.1**. Nous consid�
 # Objectifs principale du projet
 Créer une application qui permet de récupérer les films d’un support de stockage, les rechercher sur une API et pouvoir faire des fonctions de tri/recherche/affichage.  
 
-[www.meteor.com/](https://www.meteor.com/)
-
 # Stockage des données
 Pour le stockage de données nous utilisons un SGBD en NoSQL appelé **MongoDB**.   
 
 [www.mongodb.org/](https://www.mongodb.org/)  
 
-Les données sont stockées sous formes de collections, chaque champs d'un enregistrement peut être diffèrent d'un autre.
+Les données sont stockées sous formes de collections, chaques champs d'un enregistrement peut être diffèrent d'un autre.
 
-Notre application crée **trois collection distinct** :
+Notre application crée **trois collections distinctes** :
 
 1. Extensions : Collection contenant toutes les extensions de formats vidéos
 
 2. Sources : Collection contenant une liste des répertoires à scanner.
 
-3. Movies : Collection contenant toutes les informations concernant un film (contient aussi sont chemin).
+3. Movies : Collection contenant toutes les informations concernant un film (contient aussi son chemin).
 
 # API
 Cette application utilise une api :
@@ -35,23 +33,19 @@ Cette api permet de faire les requêtes directement à themoviedb. C'est elle qu
 # Architecture
 Description de l’arborescence de l’application : videojs
 
--- client : Il s’agit de la partie front end de notre application elle contient toutes les vue ainsi que leurs évènements (action exécutée lors d’un clic sur un document).  
+-- client : Il s’agit de la partie front end de notre application elle contient toutes les vues ainsi que leurs événements (actions exécutées lors d’un clic sur un document).  
 
 -- collections : Contient toutes les déclarations de collection. C’est dans ce packages que l’on génère nos trois collections : Extensions, movies, sources.
 
--- lib : Contient uniquement le router (effectue le rooting des url de l’application).
+-- lib : Contient uniquement le router (effectue le rooting des urls de l’application).
 
 -- packages : Deux packages qui gère les fichiers système et l'API. 
 
 -- public : Packages contenant toutes les images ainsi que les polices de l’application.
 
--- server : Contient tous les fichiers utilisé par le serveur. 
-
-Explication du fonctionnement général de l'application : comment elle rechercher des filmes comment elle inscrit ces données etc...
+-- server : Contient tous les fichiers utilisés par le serveur. 
 
 # Description des fichiers
-
-Ici une description plus détaillée
 
 dossier client :
 
@@ -70,23 +64,22 @@ dossier client :
 
 * header : Template permettant d'afficher le menu à gauche lorsque l'utilisateur est sur la **home page**.
 
-* home : Template principal, il fait le lien avec les autre Template. Si l'application détecte aucune source on appel automatiquement le Template **source**. 
+* home : Template principal, il fait le lien avec les autre Template. Si l'application détecte aucune source on appelle automatiquement le Template **source**. 
 
 * movie : Template pour la jaquette du film. Cette jaquette est uniquement utilisée dans la **home page** ( la home page boucle dessus suivant le nombre de film trouvé ). Ce Template gère le fait qu'il n'y est pas d'information sur le film ( l'api n'as pas trouvé le film ).
 
-* lib : Dossier contenant tous les fichier javascript nécessaire au fonctionnement de la web application.
-    > Meteor charge en priorité les fichier nommé en main.\*. Ensuite Meteor charge les fichiers dans les sous-répertoires avant les fichiers dans les répertoires parents , afin que les fichiers inclus dans le sous-répertoire le plus profond sont chargés en premier, les fichiers dans le répertoire racine soient chargés en dernier.
+* lib : Dossier contenant tous les fichiers javascript nécessaire au fonctionnement de la web application.
+    > Meteor charge en priorité les fichiers nommé en main.\*. Ensuite il charge les fichiers dans les sous-répertoires avant les fichiers dans les répertoires parents. En sommes, les fichiers à la racine sont chargé en dernier.
 
 * sources : Template de configuration, il permet d'ajouter, supprimer des sources. C'est ici aussi où l'on peut afficher ou masquer les films non trouvés.
 
-* template : Contient les templates générique, erreur 404, app, loading
-  * Pendant le chargement Meteor charge le template **app.html** qui lui-même charge le template **loading.html**.
+* template : Contient les templates génériques, erreur 404, app, loading.
+  * Pendant le chargement, Meteor affiche le template **loading.html**.
     * app.html : Chargé uniquement pendant que Meteor s’initialise. Ce Template charge le template loading.
     * loading.html : Affiche uniquement le logo de l'application pendant le chargement de celui-ci.
     
-* collections : Génère les collections pour notre base de donnée.
+* collections :
   * extensions.js : Génère / charge la collection **"Extensions"**. Elle contient toutes les extensions par défaut. Ces extensions par défaut sont contenues dans le fichier de configuration settings.json situé à la racine du projet.
-
 
   Voici un exemple d'un document de la collection **"Extensions"** :
   ```json
@@ -97,7 +90,7 @@ dossier client :
   "updateAt": 1450444573179
 }
   ```
-  * movies.js : Génère / charge la collection **"Movies"**. Elle contient la totalité des information sur les fichié scané aisni que des information concrenant les films.
+  * movies.js : Génère / charge la collection **"Movies"**. Elle contient la totalité des informations sur les fichiers scannés ainsi que des informations concernant les films.
 
   Voici un exemple d'un document de la collection **"Movies"** lorsque un film a été trouvé :
   ```json
@@ -273,7 +266,7 @@ dossier client :
     }
 
   ```
-Cette attribut est la uniquement lorsque l'api n'as pas trouvé le film ou lorsque l'utilisateur a choisi de supprimer le film à l'aide de l'interface "\_nosearch".
+Cette attribut est la uniquement lorsque l'api n'a pas trouvé le film ou lorsque l'utilisateur a choisi de supprimer le film à l'aide de l'interface "\_nosearch".
 
   * sources.js : Génére / Charge la collection **"Sources"**. Elle contient la liste des chemins vers les dossiers à scanner. 
   ```json
@@ -285,7 +278,7 @@ Cette attribut est la uniquement lorsque l'api n'as pas trouvé le film ou lorsq
   }
   ```
 
-  * lib : Contient le routeur de notre application, c’est lui qui redirige les url vers les bon Template.
+  * lib : Contient le routeur de notre application, c’est lui qui redirige les url vers les bons Templates.
 
 | Ressource URI  |                 Description                      |
 |     ---        |                    ---                           |
@@ -298,11 +291,10 @@ Cette attribut est la uniquement lorsque l'api n'as pas trouvé le film ou lorsq
 
   * server : Dossier back-end.
     * file : Scan l’arborescence des sources, ajoute des évènements afin de détecter les changements dans le système de fichier (ajout, suppression de fichier (film)).
-    * themoviedb : Ajoute un observer sur la collection **"Movies"**. Lorsque un nouvelle élément est ajouté on rechercher ces informations à l'aide de l'objet Themoviedb (packages/themoviedb.js).
-    * default_extension : Charge les extensions par défaut au démarrage du serveur si la collection **"Extensions"** est vide. Il utilise le fichier config.json pour récupérer la liste par défaut d'extension.
+    * themoviedb : Ajoute un observer sur la collection **"Movies"**. Lorsque un nouvel élément est ajouté on recherche ces informations à l'aide de l'objet themoviedb (packages/themoviedb.js).
+    * default_extension : Charge les extensions par défaut au démarrage du serveur si la collection **"Extensions"** est vide. Il utilise le fichier settings.json pour récupérer la liste d'extension par défaut .
 
 # Description des actions
-
 
 # Description des fonctionnalités
 L'application regroupe plusieurs actions possibles.
@@ -319,7 +311,7 @@ L'application regroupe plusieurs actions possibles.
 * Affichage des détails d'un film.  
   * Informations détaillées, description, score des votes, jaquette, acteurs, photo divers du film.  
 * Modification/suppression du film (si l'API à trouvé le mauvais film).    
-* Informer l'utilisateur que le système est en recherche de films (API limitée) 
+* Informer l'utilisateur que le système est en recherche de films
 
 # Origine et problèmatique du projet
 Avec l’arrivée d’internet et des connexions haut débits ces dernières années, le partage d’informations n’a cessé de grandir. La facilité aujourd’hui de télécharger un film récent ou le dernier album de votre chanteur préféré donne accès à plusieurs TO de données.  Le plus souvent les personnes qui télécharge des films les stocks de manière non-ordonnée sans renommer les fichiers. C’est très courant d’avoir plusieurs dizaines de films avec des noms de fichier qui ne correspondent pas correctement au film concerné et qui sont à plusieurs endroits différents sur les disques durs.
