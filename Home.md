@@ -1,5 +1,3 @@
-# Tables des matières temporaire
-
 # Introduction
 Ce document a pour but de vous expliquer l’architecture du projet et comment il a été construit.
 Cette application utilise le Framework **Meteor**. Nous prenons en considération que vous connaissez déjà ce Framework.
