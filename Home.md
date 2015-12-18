@@ -20,6 +20,7 @@ Notre application crée trois collection distinct :
 Cette application utilise plusieurs api :
 
 * themoviedb : cette api permet de faire les requetes directement à the movieDB. C'est elle qui nous donnes toutes les informations sur les films recherché.
+[www.themoviedb.org/](https://www.themoviedb.org/)
 
 # Architecture
 Description de l’arborescence de l’application : videojs
