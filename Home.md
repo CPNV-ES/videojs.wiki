@@ -10,24 +10,25 @@ Créer une application qui permet de récupérer les films d’un support de sto
 [www.meteor.com/](https://www.meteor.com/)
 
 # Stockage des données
-Pour le stockage de donnée nous utilisons un SGBD en NoSQL appelé **MongoDB **.   
+Pour le stockage de données nous utilisons un SGBD en NoSQL appelé **MongoDB**.   
 
 [www.mongodb.org/](https://www.mongodb.org/)  
 
-Les données sont stockées sous formes de collections, chaque champs d'un enregistrement peux être diffèrent d'un autre.
+Les données sont stockées sous formes de collections, chaque champs d'un enregistrement peut être diffèrent d'un autre.
 
-Notre application crée trois collection distinct :
+Notre application crée **trois collection distinct** :
 
-1. Extensions : Collection contenant toutes les extensions de format video
+1. Extensions : Collection contenant toutes les extensions de formats vidéos
 
 2. Sources : Collection contenant une liste des répertoires à scanner.
 
-3. Movies : Collection contenant toutes les informations concernant un film ( contient aussi sont chemin ).
+3. Movies : Collection contenant toutes les informations concernant un film (contient aussi sont chemin).
 
-# Api utilisée
-Cette application utilise plusieurs api :
+# API
+Cette application utilise une api :
 
-* themoviedb : cette api permet de faire les requetes directement à the movieDB. C'est elle qui nous donnes toutes les informations sur les films recherché.  
+## themoviedb 
+Cette api permet de faire les requêtes directement à themoviedb. C'est elle qui nous donne toutes les informations sur les films recherché. Pour pouvoir utiliser l'application il faut créer un compte sur [www.themoviedb.org](www.themoviedb.org) et faire une demande de clé d'API.
 
 [www.themoviedb.org/](https://www.themoviedb.org/)
 
