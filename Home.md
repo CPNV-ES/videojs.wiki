@@ -8,7 +8,9 @@ Cette application utilise le Framework **Meteor**. Nous prenons en considératio
 
 # Stockage des données
 Pour le stockage de donnée nous utilisons un SGBD en NoSQL appelé **MongoDB **.   
+
 [www.mongodb.org/](https://www.mongodb.org/)  
+
 Les données sont stockées sous formes de collections, chaque champs d'un enregistrement peux être diffèrent d'un autre.
 
 Notre application crée trois collection distinct :
@@ -98,7 +100,7 @@ L'application regroupe plusieurs actions possibles.
 * Modification/suppression du film (si l'API à trouvé le mauvais film).    
 * Informer l'utilisateur que le système est en recherche de films (API limitée) 
 
-# Origine du projet
+# Origine et problèmatique du projet
 Avec l’arrivée d’internet et des connexions haut débits ces dernières années, le partage d’informations n’a cessé de grandir. La facilité aujourd’hui de télécharger un film récent ou le dernier album de votre chanteur préféré donne accès à plusieurs TO de données.  Le plus souvent les personnes qui télécharge des films les stocks de manière non-ordonnée sans renommer les fichiers. C’est très courant d’avoir plusieurs dizaines de films avec des noms de fichier qui ne correspondent pas correctement au film concerné et qui sont à plusieurs endroits différents sur les disques durs.
 
 **Comment retrouver tous ces films et les afficher de façon logique ?**
