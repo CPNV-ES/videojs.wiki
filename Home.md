@@ -66,9 +66,9 @@ dossier client :
 
 * detailsNoTmdb : Template permettant d'afficher dans la vue **détails** que aucun film n'as été trouvé. Ce Template est affiché uniquement si l'api the moviedb ne nous retourne aucun film.
 
-* header : Template permettant d'afficher le menu à gauche lorsque l'utilisateur est sur la ** home page **.
+* header : Template permettant d'afficher le menu à gauche lorsque l'utilisateur est sur la **home page**.
 
-* home : Template principal, il fait le lien avec les autre Template. Si l'application détecte aucune source on appel automatiquement le Template ** source **. 
+* home : Template principal, il fait le lien avec les autre Template. Si l'application détecte aucune source on appel automatiquement le Template **source**. 
 
 * movie : Template pour la jaquette du film. Cette jaquette est uniquement utilisée dans la **home page** ( la home page boucle dessus suivant le nombre de film trouvé ). Ce Template gère le fait qu'il n'y est pas d'information sur le film ( l'api n'as pas trouvé le film ).
 
