@@ -93,6 +93,14 @@ L'application regroupe plusieurs actions possibles.
 * Modification/suppression du film (si l'API à trouvé le mauvais film).    
 * Informer l'utilisateur que le système est en recherche de films (API limitée) 
 
+# Origine du projet
+Avec l’arrivée d’internet et des connexions haut débits ces dernières années, le partage d’informations n’a cessé de grandir. La facilité aujourd’hui de télécharger un film récent ou le dernier album de votre chanteur préféré donne accès à plusieurs TO de données.  Le plus souvent les personnes qui télécharge des films les stocks de manière non-ordonnée sans renommer les fichiers. C’est très courant d’avoir plusieurs dizaines de films avec des noms de fichier qui ne correspondent pas correctement au film concerné et qui sont à plusieurs endroits différents sur les disques durs.
+
+**Comment retrouver tous ces films et les afficher de façon logique ?**
+
+Ce projet répond à cette question via un travail de groupe effectué dans le cadre du Centre Professionnel du Nord Vaudois. Ce projet est effectué lors du 1er semestre de la formation de Technicien Web par 3 étudiants.
+
+
 # Conclusion
 
 Au stade actuel l'application est fonctionnelle, elle pourrait avoir plusieurs améliorations dans de prochaines versions :
