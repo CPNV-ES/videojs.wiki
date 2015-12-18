@@ -4,6 +4,13 @@ Cette application utilise le framework javascript **Meteor 1.2.1**. Nous consid�
 * Meteor : [documentation](http://docs.meteor.com/#/basic/)
 * Javascript
 
+# Origine et problèmatique du projet
+Avec l’arrivée d’internet et des connexions haut débits ces dernières années, le partage d’informations n’a cessé de grandir. La facilité aujourd’hui de télécharger un film récent ou le dernier album de votre chanteur préféré donne accès à plusieurs TO de données.  Le plus souvent les personnes qui télécharge des films les stocks de manière non-ordonnée sans renommer les fichiers. C’est très courant d’avoir plusieurs dizaines de films avec des noms de fichier qui ne correspondent pas correctement au film concerné et qui sont à plusieurs endroits différents sur les disques durs.
+
+**Comment retrouver tous ces films et les afficher de façon logique ?**
+
+Ce projet répond à cette question via un travail de groupe effectué dans le cadre du Centre Professionnel du Nord Vaudois. Ce projet est effectué lors du 1er semestre de la formation de Technicien Web par 3 étudiants.
+
 # Objectifs principale du projet
 Créer une application qui permet de récupérer les films d’un support de stockage, les rechercher sur une API et pouvoir faire des fonctions de tri/recherche/affichage.  
 
@@ -312,14 +319,6 @@ L'application regroupe plusieurs actions possibles.
   * Informations détaillées, description, score des votes, jaquette, acteurs, photo divers du film.  
 * Modification/suppression du film (si l'API à trouvé le mauvais film).    
 * Informer l'utilisateur que le système est en recherche de films
-
-# Origine et problèmatique du projet
-Avec l’arrivée d’internet et des connexions haut débits ces dernières années, le partage d’informations n’a cessé de grandir. La facilité aujourd’hui de télécharger un film récent ou le dernier album de votre chanteur préféré donne accès à plusieurs TO de données.  Le plus souvent les personnes qui télécharge des films les stocks de manière non-ordonnée sans renommer les fichiers. C’est très courant d’avoir plusieurs dizaines de films avec des noms de fichier qui ne correspondent pas correctement au film concerné et qui sont à plusieurs endroits différents sur les disques durs.
-
-**Comment retrouver tous ces films et les afficher de façon logique ?**
-
-Ce projet répond à cette question via un travail de groupe effectué dans le cadre du Centre Professionnel du Nord Vaudois. Ce projet est effectué lors du 1er semestre de la formation de Technicien Web par 3 étudiants.
-
 
 # Conclusion
 
