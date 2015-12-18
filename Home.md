@@ -259,18 +259,18 @@ dossier client :
     }
   }
   ```
-Voici un exemple d'un élément de la collection **"Movies"** ou un film n'a pas été trouvé :
-```json
-{
-  "_id": "STLWQi4HPEPRzvtzu",
-  "path": "C:\\Users\\user_name\\Desktop\\video\\to54564to.avi",
-  "filename": "to54564to.avi",
-  "createAt": 1450451580093,
-  "updateAt": 1450451580093,
-  "_nosearch": true
-}
+  Voici un exemple d'un élément de la collection **"Movies"** ou un film n'a pas été trouvé :  
+  ```json
+    {
+      "_id": "STLWQi4HPEPRzvtzu",
+      "path": "C:\\Users\\user_name\\Desktop\\video\\to54564to.avi",
+      "filename": "to54564to.avi",
+      "createAt": 1450451580093,
+      "updateAt": 1450451580093,
+      "_nosearch": true
+    }
 
-```
+  ```
 Cette attribut est la uniquement lorsque l'api n'as pas trouvé le film ou lorsque l'utilisateur a choisi de supprimer le film au niveau à l'aide de l'interface "\_nosearch".
 
   * sources.js :
