@@ -259,7 +259,7 @@ dossier client :
     }
   }
   ```
-  Voici un exemple d'un élément de la collection **"Movies"** ou un film n'a pas été trouvé :  
+  Voici un exemple d'un élément de la collection **"Movies"** lorsque un film n'a pas été trouvé :  
   ```json
     {
       "_id": "STLWQi4HPEPRzvtzu",
