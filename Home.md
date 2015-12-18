@@ -33,7 +33,7 @@ Cette api permet de faire les requêtes directement à themoviedb. C'est elle qu
 # Architecture
 Description de l’arborescence de l’application : videojs
 
--- client : Il s’agit de la partie front end de notre application elle contient toutes les vue ainsi que leurs évènements (action exécutée lors d’un clic sur un élément).  
+-- client : Il s’agit de la partie front end de notre application elle contient toutes les vue ainsi que leurs évènements (action exécutée lors d’un clic sur un document).  
 
 -- collections : Contient toutes les déclarations de collection. C’est dans ce packages que l’on génère nos trois collections : Extensions, movies, sources.
 
@@ -86,7 +86,7 @@ dossier client :
   * extensions.js : Génère / charge la collection **"Extensions"**. Elle contient toutes les extensions par défaut. Ces extensions par défaut sont contenues dans le fichier de configuration settings.json situé à la racine du projet.
 
 
-  Voici un exemple d'un élément de la collection **"Extensions"** :
+  Voici un exemple d'un document de la collection **"Extensions"** :
   ```json
 {
   "_id": "a2eJWDMgLJ8ZJkpzS",
@@ -97,7 +97,7 @@ dossier client :
   ```
   * movies.js : Génère / charge la collection **"Movies"**. Elle contient la totalité des information sur les fichié scané aisni que des information concrenant les films.
 
-  Voici un exemple d'un élément de la collection **"Movies"** lorsque un film a été trouvé :
+  Voici un exemple d'un document de la collection **"Movies"** lorsque un film a été trouvé :
   ```json
   {
     "_id": "JSLXJav5zqmaGm47r",
@@ -259,7 +259,7 @@ dossier client :
     }
   }
   ```
-  Voici un exemple d'un élément de la collection **"Movies"** lorsque un film n'a pas été trouvé :  
+  Voici un exemple d'un document de la collection **"Movies"** lorsque un film n'a pas été trouvé :  
   ```json
     {
       "_id": "STLWQi4HPEPRzvtzu",
@@ -285,11 +285,11 @@ Cette attribut est la uniquement lorsque l'api n'as pas trouvé le film ou lorsq
 
   * lib : Contient le routeur de notre application, c’est lui qui redirige les url vers les bon Templates.
 
-| Ressource URI  | Description  |
-|---|---|
-|  / | Charge la home page (Template **home.html**)  |
-|  /film/:id |   | 
-|   |   |  
+| Ressource URI  |                 Description                      |
+|     ---        |                    ---                           |
+|  /             | Charge la home page (Template **home.html**)     |
+|  /film/:id     | Charge la vue détail (Template **details.html**), :id -> _id (clef primaire du document dans la collection **"Movies"**) si la clef primaire est invalide on redirige sur le / |  
+                                           
 
 -- lib
 
