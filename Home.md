@@ -75,14 +75,14 @@ dossier client :
 * lib : Dossier contenant tous les fichier javascript nécessaire au fonctionnement de la web application.
     > Meteor charge en priorité les fichier nommé en main.\*. Ensuite Meteor charge les fichiers dans les sous-répertoires avant les fichiers dans les répertoires parents , afin que les fichiers inclus dans le sous-répertoire le plus profond sont chargés en premier, les fichiers dans le répertoire racine soient chargés en dernier.
 
-* sources : Template de configuration, il permet d'ajouter, supprimer des sources. C'est ici aussi où l'on peut  afficher ou masquer les films non trouvés.
+* sources : Template de configuration, il permet d'ajouter, supprimer des sources. C'est ici aussi où l'on peut afficher ou masquer les films non trouvés.
 
 * template : Contient les templates générique, erreur 404, app, loading
-  * Pendant le chargement Meteor charge le Template **app.html** qui lui-même charge le Template **loading.html**.
-    * app.html : Est chargé uniquement pendant que Meteor s’initialise. Ce Template charge le template loading.
-    * loanding.html : Affiche uniquement le logo de l'application pendant le chargement de celui-ci.
+  * Pendant le chargement Meteor charge le template **app.html** qui lui-même charge le template **loading.html**.
+    * app.html : Chargé uniquement pendant que Meteor s’initialise. Ce Template charge le template loading.
+    * loading.html : Affiche uniquement le logo de l'application pendant le chargement de celui-ci.
     
-* collections : Génére les collection au nivau de notre base de données.
+* collections : Génére les collections au niveau de notre base de données.
   * E
 
 -- lib
