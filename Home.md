@@ -76,8 +76,10 @@ Ici une description plus détaillée
 # Description des actions
 
 
-# Description des fonctionalités
-
+# Description des fonctionnalités
+L'application regroupe plusieurs actions possibles.
+* Ajout/suppression de chemin système pour récupérer les fichiers vidéos.
+* Affichage des films via l'interface 
 
 # Conclusion
 
