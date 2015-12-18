@@ -271,7 +271,7 @@ dossier client :
     }
 
   ```
-Cette attribut est la uniquement lorsque l'api n'as pas trouvé le film ou lorsque l'utilisateur a choisi de supprimer le film au niveau à l'aide de l'interface "\_nosearch".
+Cette attribut est la uniquement lorsque l'api n'as pas trouvé le film ou lorsque l'utilisateur a choisi de supprimer le film à l'aide de l'interface "\_nosearch".
 
   * sources.js :
 
