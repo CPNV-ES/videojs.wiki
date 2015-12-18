@@ -1,12 +1,12 @@
-Welcome to the videojs wiki!
-
-Tables des matières temporaire
+### Find my movies
+### Tables des matières temporaire
 
 # Introduction
-Ce document a pour but de vous expliquer l’architecture de cette application. Cette application utilise le Framework Meteor. Nous prenons en considération que vous connaissez déjà ce Framework.
+Ce document a pour but de vous expliquer l’architecture du projet et comment il a été construit.
+Cette application utilise le Framework **Meteor**. Nous prenons en considération que vous connaissez déjà ce Framework. [www.meteor.com/](https://www.meteor.com/)
 
 # Stockage des données
-Pour le stockage de donnée nous utilisons un SGBD en NoSQL appelé **MongoDB **. Les données sont stockées sous formes de collections, chaque champs d'un enregistrement peux être diffèrent d'un autre.
+Pour le stockage de donnée nous utilisons un SGBD en NoSQL appelé **MongoDB **. [www.mongodb.org/](https://www.mongodb.org/) Les données sont stockées sous formes de collections, chaque champs d'un enregistrement peux être diffèrent d'un autre.
 
 Notre application crée trois collection distinct :
 
