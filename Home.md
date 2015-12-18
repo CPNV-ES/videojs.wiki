@@ -1,6 +1,8 @@
 # Introduction
 Ce document a pour but de vous expliquer l’architecture du projet et comment il a été construit.
-Cette application utilise le Framework **Meteor**. Nous prenons en considération que vous connaissez déjà ce Framework.
+Cette application utilise le framework javascript **Meteor 1.2.1**. Nous considérons donc que vous connaissez : 
+* Meteor : [documentation](http://docs.meteor.com/#/basic/)
+* Javascript
 
 # Objectifs principale du projet
 Créer une application qui permet de récupérer les films d’un support de stockage, les rechercher sur une API et pouvoir faire des fonctions de tri/recherche/affichage.  
